@@ -138,3 +138,8 @@ export default function QRPreview({ qrRef, qrValue, merchantName, upiId, razorpa
     </div>
   );
 }
+
+
+
+
+
